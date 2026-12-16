@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- The share image. Open at 1200x630 and screenshot to assets/og.jpg (see README). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:"Bodoni Moda";src:url("../../fonts/bodoni-moda.woff2") format("woff2");font-weight:400 600}
+@font-face{font-family:"Jost";src:url("../../fonts/jost.woff2") format("woff2");font-weight:400 500}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:#fff;color:#16121D;overflow:hidden;position:relative;font-family:"Jost",sans-serif}
+.copy{position:absolute;left:80px;top:0;bottom:0;width:620px;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.word{height:96px;width:auto;align-self:flex-start}
+h1{font:400 76px/1 "Bodoni Moda",serif;font-variation-settings:"opsz" 64;letter-spacing:-.025em}
+.u{position:relative;display:inline-block;white-space:nowrap;isolation:isolate}
+.u::after{content:"";position:absolute;left:-3%;right:-5%;bottom:-.07em;height:.24em;z-index:-1;background:url("../../assets/paint/stroke-underline.webp") center/100% 100% no-repeat}
+p{font-size:26px;line-height:36px;color:#514B5E}
+p i{font-style:normal;display:inline-block;width:6px;height:6px;border-radius:50%;background:#4B2A8F;margin:0 12px;vertical-align:middle}
+.violet{position:absolute;right:-24px;top:50%;width:520px;transform:translateY(-50%) rotate(-6deg)}
+</style>
+<div class="copy">
+  <img class="word" src="../../assets/brand/wordmark.png" alt="">
+  <h1>Nobody else is wearing <span class="u">this one</span></h1>
+  <p>Curated vintage<i></i>80s to 00s<i></i>Detroit</p>
+</div>
+<img class="violet" src="../../assets/violet-1000.webp" alt="">
