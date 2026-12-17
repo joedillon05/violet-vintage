@@ -1,2 +1,4 @@
 page.html
 .DS_Store
+__pycache__/
+tools/paint/models/
