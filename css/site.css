@@ -335,7 +335,7 @@ html.lenis,html.lenis body{height:auto}
   .nav-progress{display:none}
   .hero{padding-top:8px}
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:0}
-  .flower{order:-1;width:min(60vw,400px);margin:0 -6vw 12px 0}
+  .flower{order:-1;justify-self:center;width:min(64vw,360px);margin:0 0 16px}
   .hero-title{font-size:clamp(2.75rem,11.5vw,5rem)}
   .rail{grid-template-columns:repeat(2,minmax(0,1fr))}
   .piece:nth-child(odd) .piece-tile::before{left:0}
